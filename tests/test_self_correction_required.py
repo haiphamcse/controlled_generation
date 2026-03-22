@@ -14,9 +14,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'self_correctio
 import self_correction as sc
 from examples.valid_not_verified import INPUT_PROGRAM, VALID_NOT_VERIFIED
 
-# VERUS_PATH = os.environ.get("VERUS_PATH", "/Users/lelarge/verus/verus")
-VERUS_PATH = os.environ.get("VERUS_PATH", r"C:\Users\HaiPham\Downloads\verus-0.2026.03.17.a96bad0-x86-win\verus-x86-win\verus.exe")
-
+VERUS_PATH = os.environ.get("VERUS_PATH", "/Users/lelarge/verus/verus")
 has_verus = shutil.which(VERUS_PATH) is not None or os.path.isfile(VERUS_PATH)
 
 

@@ -135,7 +135,6 @@ def generate_unconstrained(
 
     for _ in range(max_tokens):
         logits = gpt2(inputs, **params, n_head=n_head)[-1]
-
         if temperature == 0.0:
             next_id = int(np.argmax(logits))
         else:
